@@ -1,2 +1,2 @@
 # DevOps Git Practice Project
-- This project is for learning Git branching.
+- This project is for learning Git branching..
