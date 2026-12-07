@@ -1,0 +1,1 @@
+# DevOps Git Practice Project git status git add README.md git commit -m Initial commit: Added README file git checkout -b feature-update echo - This project is for learning Git branching. git add README.md git commit -m Updated README with project details git checkout main git merge feature-update
